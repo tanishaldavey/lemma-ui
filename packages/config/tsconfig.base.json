@@ -4,6 +4,16 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "jsx": "react-jsx",
-    "moduleResolution": "node"
-  }
+    "moduleResolution": "bundler",
+    "module": "ESNext",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true, // <--- Vite handles the emit, not TS
+
+    "baseUrl": ".",
+    "paths": {
+      "*": ["node_modules/*", "../../node_modules/*"]
+    }
+  },
+  "include": ["src/**/*", "**/*.stories.tsx"]
 }
