@@ -1,0 +1,32 @@
+# --- Lemma UI .gitignore ---
+
+# Node / Package Managers
+node_modules
+.pnpm-debug.log*
+
+# Build Outputs
+dist
+out
+.next
+.turbo
+build
+*.tsbuildinfo
+
+# Environment / Secrets
+.env
+.env.*.local
+
+# Testing / Coverage
+coverage
+.chromatic
+
+# Storybook
+storybook-static
+
+# IDE / System
+.vscode
+.idea
+.DS_Store
+
+# Logs
+*.log
