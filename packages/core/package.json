@@ -2,10 +2,12 @@
   "name": "@lemma-ui/core",
   "dependencies": {
     "@lemma-ui/config": "workspace:*",
+    "@stylexjs/stylex": "^0.18.2",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
   "devDependencies": {
+    "@stylexjs/unplugin": "^0.18.2",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@types/react": "^19.2.14",
